@@ -1,5 +1,8 @@
-## Hi there 👋
-
+Ariciaa James,
+VIT Bhopal, 
+B.Tech Bioengineering, 
+First Year Student, 
+✨Passionate about exploring the intersection of biology, technology, and data-driven healthcare solutions✨
 <!--
 **ariciaajames/ariciaajames** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
